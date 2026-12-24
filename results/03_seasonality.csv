@@ -1,0 +1,13 @@
+arrival_date_month,bookings,cancelled,cancellation_rate_pct
+January,5876,1804,30.7
+February,8007,2688,33.6
+March,9727,3146,32.3
+April,11051,4516,40.9
+May,11712,4675,39.9
+June,10897,4533,41.6
+July,12601,4741,37.6
+August,13826,5237,37.9
+September,10485,4115,39.2
+October,11074,4245,38.3
+November,6723,2121,31.5
+December,6695,2367,35.4
