@@ -1,0 +1,12 @@
+metric,value
+bookings,118674.0
+cancelled,44188.0
+cancellation_rate_pct,37.23
+room_nights,409256.0
+cancelled_room_nights,154216.0
+cancelled_nights_share_pct,37.7
+revenue_total,42718098.0
+revenue_cancelled,16721837.0
+revenue_at_risk_pct,39.1
+average_daily_rate,102.4
+median_nights,3.0
