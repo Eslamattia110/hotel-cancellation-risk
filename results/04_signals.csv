@@ -1,0 +1,7 @@
+signal,bookings,share_of_bookings_pct,cancellation_rate_pct,share_of_cancelled_revenue_pct
+previous cancellation on record,6478,5.5,91.7,8.0
+repeat guest,3505,3.0,15.7,0.6
+no special requests made,69873,58.9,48.0,68.9
+lead time over 90 days,51063,43.0,50.7,59.2
+no deposit taken,103926,87.6,28.5,78.4
+group booking,19775,16.7,61.2,16.7
