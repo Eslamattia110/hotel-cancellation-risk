@@ -1,0 +1,4 @@
+# raw data is downloaded by scripts/load_data.py
+data/*.csv
+~$*.xlsx
+__pycache__/
