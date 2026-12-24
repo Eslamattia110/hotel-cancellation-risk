@@ -1,0 +1,14 @@
+market_segment,hotel,bookings,cancelled,cancellation_rate_pct
+Groups,City Hotel,13967,9623,68.9
+Offline TA/TO,City Hotel,16663,7172,43.0
+Groups,Resort Hotel,5808,2473,42.6
+Online TA,City Hotel,38613,14482,37.5
+Online TA,Resort Hotel,17552,6242,35.6
+Aviation,City Hotel,231,51,22.1
+Corporate,City Hotel,2969,640,21.6
+Direct,City Hotel,6034,1053,17.5
+Complementary,Resort Hotel,201,33,16.4
+Corporate,Resort Hotel,2273,350,15.4
+Offline TA/TO,Resort Hotel,7406,1135,15.3
+Direct,Resort Hotel,6436,877,13.6
+Complementary,City Hotel,519,55,10.6
